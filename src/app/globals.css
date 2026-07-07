@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Color variables are injected at runtime by the root layout
+   (see lib/theme/css-vars.ts). Nothing brand-specific lives here. */
+
+@layer base {
+  * { @apply border-border; }
+  html { scroll-behavior: smooth; }
+  body { @apply bg-background text-foreground antialiased; }
+  [dir="rtl"] body { @apply font-arabic; }
+  [dir="ltr"] body { @apply font-latin; }
+  :focus-visible { @apply outline-2 outline-offset-2 outline-accent; }
+}
+
+@layer utilities {
+  .container-store { @apply mx-auto w-full max-w-7xl px-4 sm:px-6; }
+}

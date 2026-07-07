@@ -1,0 +1,9 @@
+{
+  "nav": { "home": "Home", "shop": "Shop", "categories": "Categories", "cart": "Cart", "wishlist": "Wishlist", "account": "My account", "search": "Search products" },
+  "product": { "add_to_cart": "Add to cart", "out_of_stock": "Out of stock", "sale": "Sale", "new": "New", "reviews": "Reviews", "related": "You may also like" },
+  "cart": { "title": "Shopping cart", "empty": "Your cart is empty", "subtotal": "Subtotal", "shipping": "Shipping", "tax": "Tax", "total": "Total", "checkout": "Checkout", "coupon": "Coupon code", "apply": "Apply" },
+  "checkout": { "title": "Checkout", "shipping_address": "Shipping address", "payment_method": "Payment method", "place_order": "Place order", "order_success": "Order placed successfully" },
+  "account": { "login": "Log in", "register": "Create account", "logout": "Log out", "forgot_password": "Forgot password?", "orders": "My orders", "addresses": "Addresses", "profile": "Profile" },
+  "common": { "loading": "Loading", "save": "Save changes", "cancel": "Cancel", "delete": "Delete", "edit": "Edit", "view_all": "View all", "no_results": "No results found" },
+  "newsletter": { "placeholder": "Your email address", "subscribe": "Subscribe", "success": "Subscribed successfully" }
+}

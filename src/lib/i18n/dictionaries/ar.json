@@ -1,0 +1,9 @@
+{
+  "nav": { "home": "الرئيسية", "shop": "المتجر", "categories": "الأقسام", "cart": "السلة", "wishlist": "المفضلة", "account": "حسابي", "search": "ابحث عن منتج" },
+  "product": { "add_to_cart": "أضف للسلة", "out_of_stock": "غير متوفر", "sale": "خصم", "new": "جديد", "reviews": "التقييمات", "related": "منتجات مشابهة" },
+  "cart": { "title": "سلة التسوق", "empty": "سلتك فارغة", "subtotal": "الإجمالي الفرعي", "shipping": "الشحن", "tax": "الضريبة", "total": "الإجمالي", "checkout": "إتمام الطلب", "coupon": "كود الخصم", "apply": "تطبيق" },
+  "checkout": { "title": "إتمام الطلب", "shipping_address": "عنوان الشحن", "payment_method": "طريقة الدفع", "place_order": "تأكيد الطلب", "order_success": "تم تسجيل طلبك بنجاح" },
+  "account": { "login": "تسجيل الدخول", "register": "إنشاء حساب", "logout": "تسجيل الخروج", "forgot_password": "نسيت كلمة المرور؟", "orders": "طلباتي", "addresses": "العناوين", "profile": "الملف الشخصي" },
+  "common": { "loading": "جاري التحميل", "save": "حفظ التغييرات", "cancel": "إلغاء", "delete": "حذف", "edit": "تعديل", "view_all": "عرض الكل", "no_results": "لا توجد نتائج" },
+  "newsletter": { "placeholder": "بريدك الإلكتروني", "subscribe": "اشترك", "success": "تم الاشتراك بنجاح" }
+}
